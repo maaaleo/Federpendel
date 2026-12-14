@@ -11,7 +11,7 @@ class Universe {
     this( time, new ArrayList<StellarObject>() );
   }
   
-  public Time time () {
+  public Time getTime () {
     return this._time;
   }
   
